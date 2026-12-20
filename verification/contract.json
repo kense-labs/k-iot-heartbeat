@@ -1,0 +1,8 @@
+{
+  "scope": "设备心跳在线判定引擎，严格检测时钟回拨 (now < last_seen)、超时窗口与边界等号在线判定，拒绝非正超时配置。",
+  "domain": "当前时间、心跳时间戳与超时阈值共 16 组设备在线判定验证。",
+  "mutant": [
+    "    let online = elapsed <= timeout_ms;",
+    "    let online = elapsed < timeout_ms;"
+  ]
+}
