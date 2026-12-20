@@ -1,4 +1,4 @@
-namespace core;
+namespace iot_heartbeat_core;
 
 import std;
 

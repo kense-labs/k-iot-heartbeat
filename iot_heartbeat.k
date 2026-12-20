@@ -1,7 +1,7 @@
 namespace iot_heartbeat;
 
 import std;
-import .internal.core;
+import .internal.iot_heartbeat_core;
 
 struct HeartbeatStatus {
     ok:         bool = false,
@@ -23,7 +23,7 @@ fn mark_online(last_seen_ms: i64, now_ms: i64, timeout_ms: i64) -> HeartbeatStat
     if now_ms < last_seen_ms || last_seen_ms < 0 {
         return HeartbeatStatus { ok: false, rc: 2, .. };
     }
-    let elapsed = core::elapsed_ms(now_ms, last_seen_ms);
+    let elapsed = iot_heartbeat_core::elapsed_ms(now_ms, last_seen_ms);
     let online = elapsed <= timeout_ms;
     return HeartbeatStatus { ok: true, rc: 0, online: online, elapsed_ms: elapsed };
 }
