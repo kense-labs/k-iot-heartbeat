@@ -1,6 +1,6 @@
 # k-iot-heartbeat
 
-K1874 · 设备在线判定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1874 · 设备在线判定 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 设备心跳在线判定引擎，严格检测时钟回拨 (now < last_seen)、超时窗口与边界等号在线判定，拒绝非正超时配置。
 
@@ -11,7 +11,7 @@ K1874 · 设备在线判定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import iot_heartbeat;`：
 
 ```sh
-k add kense-labs/k-iot-heartbeat --version "^0.1.0"
+k add kense-labs/k-iot-heartbeat --version "^0.1.1"
 k lock
 k audit
 ```
